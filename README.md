@@ -1,0 +1,2 @@
+# RYBIN 0.2 Alpha
+Android 13–14. Native Java Android Views prototype. Open in Android Studio with Gradle 8.9, JDK 17, SDK 35, or upload all project files including .github to a GitHub repository and run Actions / Build RYBIN APK. Download artifact, unzip, install app-debug.apk. Select RYBIN as Home only if supported; retain original launcher. Test while parked. Demo map and generic vector car; model name is text only. External apps handle navigation, music and phone. No CAN, GPS or media integration yet. Build not verified in local environment.
